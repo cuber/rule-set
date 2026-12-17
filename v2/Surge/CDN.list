@@ -8,6 +8,7 @@ DOMAIN,ardownload3.adobe.com
 DOMAIN,armdl.adobe.com
 DOMAIN,armmf.adobe.com
 DOMAIN,auth.docker.io
+DOMAIN,cache.pack.google.com
 DOMAIN,cc-ext-prod-pkgs.s3.amazonaws.com
 DOMAIN,ccmdl.adobe.com
 DOMAIN,ccmdls.adobe.com
@@ -24,17 +25,21 @@ DOMAIN,d1ln4m3c7n87ju.cloudfront.net
 DOMAIN,desktop.docker.com
 DOMAIN,dl-ssl.google.com
 DOMAIN,dl.google.com
+DOMAIN,dl.l.google.com
 DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 DOMAIN,download-installer.cdn.mozilla.net
 DOMAIN,download.amd.com
 DOMAIN,download.cdn.mozilla.net
 DOMAIN,download.cue.im
 DOMAIN,download.docker.com
+DOMAIN,download.mlcc.google.com
 DOMAIN,download.mozilla.org
+DOMAIN,download.tensorflow.google.com
 DOMAIN,download.todesktop.com
 DOMAIN,download.visualstudio.microsoft.com
 DOMAIN,downloads.claude.ai
 DOMAIN,downloads.cursor.com
+DOMAIN,drive.usercontent.google.com
 DOMAIN,drivers.amd.com
 DOMAIN,ffc-icons.oobesaas.adobe.com
 DOMAIN,ffc-static-cdn.oobesaas.adobe.com
@@ -43,8 +48,12 @@ DOMAIN,ftp.mozilla.org
 DOMAIN,get.docker.com
 DOMAIN,hatch.metaaivm.com
 DOMAIN,marketplace.cursorapi.com
+DOMAIN,maven.google.com
 DOMAIN,oneclient.sfx.ms
+DOMAIN,packages.cloud.google.com
 DOMAIN,persistent.oaistatic.com
+DOMAIN,play-games.googleusercontent.com
+DOMAIN,play-lh.googleusercontent.com
 DOMAIN,prod-rel-ffc-ccm.oobesaas.adobe.com
 DOMAIN,production.cloudflare.docker.com
 DOMAIN,production.cloudfront.docker.com
@@ -69,6 +78,9 @@ DOMAIN,update.googleapis.com
 DOMAIN,ws.gmgn.ai
 DOMAIN,www2.ati.com
 DOMAIN-SUFFIX,blob.core.windows.net
+DOMAIN-SUFFIX,c.android.clients.google.com
+DOMAIN-SUFFIX,c.pack.google.com
+DOMAIN-SUFFIX,c.play.google.com
 DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,cdn.hf.co
 DOMAIN-SUFFIX,cdn.office.net
@@ -81,6 +93,7 @@ DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,gallerycdn.vsassets.io
 DOMAIN-SUFFIX,googlesource.com
 DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,gvt1-cn.com
 DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,igcdn.com
 DOMAIN-SUFFIX,lbserver.xyz
@@ -102,3 +115,5 @@ DOMAIN-SUFFIX,vscode-cdn.net
 DOMAIN-SUFFIX,watch.x.com
 DOMAIN-SUFFIX,xethub-eu.hf.co
 DOMAIN-SUFFIX,xethub.hf.co
+DOMAIN-SUFFIX,xn--ngstr-cn-8za9o.com
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com
